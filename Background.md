@@ -4,7 +4,19 @@ Zombie attack 3 takes place on a college campus after an outbreak from the Culle
 
 **Characters**
 
-Zombie attack 3 revolves around 6 main characters and their story as they try to survive the zombie apocalypse. J was sleeping in her room when the initial outbreak occurred and actually slept through most of the initial chaos. she would wake up hours later confused and hungry. X's original whereabouts are currently unknown. C was eating cupcakes in the cafeteria when zombies stormed the facility forcing her to fight them off with spoons and carbs. Afterwards she took a nap inside a study room tired from her long day of zombie slaying. M was leading a memorial service to mourn his failure in summoning Edward with his fellow society members when the service was interrupted by a hoard of zombies. Sadly many members of the Edward Cullen Society were lost/sacrificed that day because they believed that this was an offering to their god Edward. K was actually off campus doing a photo shoot for GQ magazine when the initial outbreak occurred. when he returned to school after a long day of photo shoots he had to run for his life and he barely made it to safety as an unusually large hoard of zombies went after him. Finally Z was taking a walk through the fountains when the outbreak occurred. However it actually took him a few hours to realize what was happening because out of sheer luck he did not encounter a zombie.
+Zombie attack 3 revolves around 6 main characters and their story as they try to survive the zombie apocalypse. 
+
+J was sleeping in her room when the initial outbreak occurred and actually slept through most of the initial chaos. she would wake up hours later confused and hungry.
+
+ X's original whereabouts are currently unknown.
+
+ C was eating cupcakes in the cafeteria when zombies stormed the facility forcing her to fight them off with spoons and carbs. Afterwards she took a nap inside a study room tired from her long day of zombie slaying.
+
+ M was leading a memorial service to mourn his failure in summoning Edward with his fellow society members when the service was interrupted by a hoard of zombies. Sadly many members of the Edward Cullen Society were lost/sacrificed that day because they believed that this was an offering to their god Edward. 
+
+K was actually off campus doing a photo shoot for GQ magazine when the initial outbreak occurred. when he returned to school after a long day of photo shoots he had to run for his life and he barely made it to safety as an unusually large hoard of zombies went after him. 
+
+Finally Z was taking a walk through the fountains when the outbreak occurred. However it actually took him a few hours to realize what was happening because out of sheer luck he did not encounter a zombie.
 
 **Plot**
 
