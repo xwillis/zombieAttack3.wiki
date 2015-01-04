@@ -21,3 +21,11 @@ Finally Z was taking a walk through the fountains when the outbreak occurred. Ho
 **Plot**
 
 Zombie attack 3 begins when a student's science experiment goes wrong.The student was attempting to summon the almighty Edward Cullen in the Bio-medical engineering lab when an explosion occurs. Afterwards there was only a single lump of goo sitting in the middle of the lab. Disappointed the student swept the goo up and threw it away. However a few day later the first zombie, not including Z, was spotted on campus. No one knows what really happened but soon zombies spread across the University and the remaining students were forced to group up and try to survive.
+
+**Developement**
+
+Zombie attack 3 started being developed on January 3rd 2015 by XCJ. It plans on having it release date on December 31st 2015, with the game being beta-testable by early October of the year.
+
+**Sequels**
+
+There are currently plans to create Zombie attack 2, Zombie attack 1, and a few other offshoots of the orniginal Zombie attack 3.
