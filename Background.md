@@ -1,3 +1,8 @@
+**Gameplay**
+
+The game is styled after the popular board game risk with players taking turns to conquer territories and fight off enemies.
+
+
 **Setting**
 
 Zombie attack 3 takes place on a college campus after an outbreak from the Cullen Engineering building on January 1st 2015. 
