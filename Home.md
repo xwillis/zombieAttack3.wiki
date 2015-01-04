@@ -3,3 +3,5 @@ Take over the world (or at least get rid of your opponents) while minding the zo
 
 Because they will kill you.  
 Legit don't forget about them.
+
+Zombie Attack 3 is the first installment of a multi-part series. 
