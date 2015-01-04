@@ -21,6 +21,7 @@ Characters
 * 19 year old biochemistry student
 * likes world domination, pancakes, and brunch with mom
 * M says "i am a completely normal, and boring college student"
+* is an avid _Twilight_ fanatic and is the founder and president of the Edward Cullen Society
 
 **K**
 * 21 year old finance student
