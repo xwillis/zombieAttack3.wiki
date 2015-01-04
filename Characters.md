@@ -5,7 +5,7 @@ Characters
 **J** 
 * 20 year old political science student
 * likes to watch  movies, whales, and biting people
-* J is rather mediocre at everything and is rather oblivious in social situations, according to J "snoofoo", whatever that means...
+* J pretty weird and on most days enjoys "slugging" around her room
 
 **X**
 * 19 year old biomedical engineering student
