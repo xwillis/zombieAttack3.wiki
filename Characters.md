@@ -23,9 +23,9 @@ Characters
 * is an avid _Twilight_ fanatic and is the founder and president of the Edward Cullen Society
 
 **K**
-* 21 year old east asian studies student
-* like working out, nude modeling, floral arrangement
-* ideally K would like to "purse a career as an international model, east asian studies is simply a backup in case of the unlikely event that I do not make it"
+* 21 year old medieval literature student
+* likes working out, nude modeling, floral arrangement
+* ideally K would like to "purse a career as an international model, medieval literature is simply a backup in case of the unlikely event that I do not make it"
 * he finds it difficult to get away from people, they are too attracted to him, they flock to him like ants to honey
 
 **Z** 
