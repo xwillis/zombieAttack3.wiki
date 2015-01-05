@@ -9,7 +9,7 @@ Characters
 
 **X**
 * 19 year old biomedical engineering student
-* likes seals, likes to read, and likes programming code, especially python 2 
+* likes seals, likes to read, and likes programming code and she also likes python too!
 * rumors have spread about X's secret hobby, quote X "i have no clue what you're talking about"
 
 **C** 
