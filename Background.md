@@ -33,4 +33,4 @@ Zombie attack 3 started being developed on January 3rd 2015 by XCJ. It plans on 
 
 **Sequels**
 
-There are currently plans to create Zombie attack 2, Zombie attack 1, and a few other offshoots of the original Zombie attack 3.
+There are currently plans to create a few other offshoots of the original Zombie attack 3.
